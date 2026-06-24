@@ -1,0 +1,28 @@
+# Virtual environment folder
+.venv/
+venv/
+ENV/
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Environment files containing secrets
+.env
+
+# Project build & packaging files
+build/
+dist/
+*.egg-info/
+
+# IDE configurations
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
